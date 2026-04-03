@@ -1,0 +1,25 @@
+# --- Dependency / Vendor ---
+# Semua library dari bower sebaiknya diinstal ulang lewat bower.json
+assets/bower_components/
+
+# Jika Anda menggunakan library manual yang bersifat pihak ketiga
+library/dompdf/
+
+# --- User Generated Content (Uploads) ---
+# Folder ini biasanya berisi gambar produk atau bukti bayar yang dinamis
+# Kita abaikan isinya, tapi tetap pertahankan foldernya
+gambar/bukti_pembayaran/*
+gambar/produk/*
+gambar/user/*
+!gambar/bukti_pembayaran/.gitkeep
+!gambar/produk/.gitkeep
+!gambar/user/.gitkeep
+
+# --- OS Metadata ---
+.DS_Store
+Thumbs.db
+
+# --- Laragon / Environment ---
+# Jika ada file konfigurasi database atau env (walaupun tidak terlihat di list)
+.env
+php_errors.log

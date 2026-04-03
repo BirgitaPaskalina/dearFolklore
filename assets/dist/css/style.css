@@ -1,0 +1,36 @@
+/* Dear Folklore - Minimalist Boutique Utilities
+   Semua layout utama menggunakan Tailwind.
+   File ini hanya untuk fix minor & estetika tambahan.
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Transisi logo saat navbar mengecil (opsional jika ingin efek canggih) */
+nav.sticky-small {
+    @apply h-16 md:h-20;
+}
+
+nav.sticky-small img {
+    @apply h-10 md:h-16;
+}
+
+/* Scrollbar Style */
+::-webkit-scrollbar {
+    width: 5px;
+}
+::-webkit-scrollbar-track {
+    background: #fefefe;
+}
+::-webkit-scrollbar-thumb {
+    background: #e0b970;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #655935;
+}
+
+/* Fix untuk konten yang tersembunyi di bawah navbar di halaman tertentu */
+.content-wrapper {
+    @apply pt-10;
+}
